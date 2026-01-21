@@ -1,0 +1,25 @@
+# Cursor IDE ignore file
+# Files and directories listed here will be ignored by Cursor's indexing
+
+# Environment variables - keep API keys private
+.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
