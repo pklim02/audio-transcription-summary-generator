@@ -12,7 +12,7 @@ A Streamlit application that transcribes audio files and generates summaries usi
 
 ### 1. Clone or Navigate to the Project
 ```bash
-cd synthetic_dataset_generator
+cd audio-transcription-summary-generator
 ```
 
 ### 2. Create and Activate Virtual Environment
@@ -60,41 +60,4 @@ The app will open in your browser at `http://localhost:8501`
 - **OS**: Windows, macOS, or Linux
 - **Internet**: Required for OpenAI API calls
 
-## ✨ Features
-
-- **Audio Transcription**: Upload MP3/WAV files (up to 15 minutes)
-- **AI Summarization**: Get concise summaries with key points
-- **Cloud-based Processing**: Fast and reliable OpenAI API
-- **Modern UI**: Dark theme with smooth, futuristic design
-- **Simple Setup**: No GPU or heavy dependencies required
-
-## 🔒 Security Notes
-
-- The `.env` file is automatically ignored by git (see `.gitignore`)
-- Never commit your `.env` file or share your API keys
-- Audio files and transcripts are processed via OpenAI's secure API
-
-## 📦 Project Structure
-
-```
-synthetic_dataset_generator/
-├── app.py              # Main Streamlit application
-├── requirements.txt    # Python dependencies (PyTorch, Transformers, etc.)
-├── .env                # Your OpenAI API key (not committed)
-├── .gitignore         # Git ignore rules
-├── .cursorignore      # Cursor IDE ignore rules
-├── README.md          # This file
-└── venv/              # Virtual environment (not committed)
-```
-
-## 🛠️ Development
-
-To add new dependencies:
-```bash
-pip install package-name
-pip freeze > requirements.txt
-```
-
-## 📝 License
-
-MIT License
+#
